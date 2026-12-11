@@ -1,10 +1,10 @@
-# Ice and Fire Starling Preview 8 Port
+# Ice and Fire Starling 0.9.2 Port
 
-This repository is the local bootstrap for a Starling Preview 8 port of Ice and Fire. The initial scope is one fire dragon with a placeholder visual, manually spawned and visible in game. The dragon should fly, choose a target, and deal damage on the server.
+This repository is the local bootstrap for a Starling 0.9.2 port of Ice and Fire. The initial scope is one fire dragon with a placeholder visual, manually spawned and visible in game. The dragon should fly, choose a target, and deal damage on the server.
 
 ## Target
 
-- Starling Preview 8
+- Starling 0.9.2
 - Reference implementation: Ice and Fire for Minecraft 1.18.2, Forge 2.1.12 (candidate)
 - Initial entity: one fire dragon
 - Initial scope excludes implementing code
