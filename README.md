@@ -1,6 +1,6 @@
 # Ice and Fire Starling 0.9.2 Port
 
-This repository is the local bootstrap for a Starling 0.9.2 port of Ice and Fire. The initial scope is one fire dragon with a placeholder visual, manually spawned and visible in game. The dragon should fly, choose a target, and deal damage on the server.
+The project goal is to port Ice and Fire to Starling 0.9.2. The initial implementation milestone has not yet been defined.
 
 ## Target
 
@@ -11,7 +11,7 @@ This repository is the local bootstrap for a Starling 0.9.2 port of Ice and Fire
 
 The Minecraft/Forge version is a reference candidate, not a verified compatibility claim. Confirm the exact upstream artifact, source, and license before using or redistributing them. Keep source analysis and evidence separate from any future port implementation.
 
-## Initial acceptance criteria
+## Possible future acceptance criteria
 
 - A dragon can be spawned manually in a test world.
 - Its placeholder visual is visible to the player.
@@ -19,7 +19,7 @@ The Minecraft/Forge version is a reference candidate, not a verified compatibili
 - It selects a target.
 - Damage is applied by the server.
 
-These are goals for a later implementation. This bootstrap contains documentation only and does not claim that any criterion currently works.
+These are candidate goals for later implementation, not a defined initial milestone. This bootstrap contains documentation only and does not claim that any criterion currently works.
 
 ## Repository guidance
 
