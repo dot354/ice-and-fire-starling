@@ -1,4 +1,4 @@
-# Ice and Fire Starling Preview 8 Port Instructions
+# Ice and Fire Starling 0.9.2 Port Instructions
 
 Read this file before working in the repository. Check for additional `AGENTS.md` files in directories you will edit. Apply these instructions to delegated work and review the result before accepting it.
 
